@@ -34,9 +34,9 @@ Kontrolní součty SHA-256: [SHA256SUMS.txt](download/SHA256SUMS.txt)
 
 ## Použití
 
-1. Telefon i počítač musí být ve stejné Wi-Fi.
+1. Doma stačí stejná Wi-Fi. Na dálku použijte Tailscale (viz „Na dálku“ níže).
 2. V okně ARSTL Dohled stiskněte **Hledat telefony** (adresa se vyplní sama) nebo zadejte IP telefonu ručně (např. `192.168.0.5`). Přidejte **heslo, které ukazuje telefon**, a stiskněte **Připojit**.
-3. Obraz můžete otočit (0/90/180/270°). Tlačítko **Nahrávat** ukládá video se zvukem do souborů `.mkv` po 5 minutách.
+3. Obraz můžete otočit (bez otočení / doprava / doleva / 180°; telefon už obraz narovnává sám). Tlačítko **Nahrávat** ukládá video se zvukem do souborů `.mkv` po 5 minutách.
 
 Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuje vždy a zvuk je i ve záznamu.
 
@@ -44,3 +44,10 @@ Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuj
 
 - Programy nejsou podepsané a vznikly automatickým sestavením; instalujte je jen z tohoto repozitáře.
 - Telefon vysílá bez šifrování a bez hesla po vaší domácí síti. Nepoužívejte ho ve veřejné Wi-Fi.
+
+## Na dálku (mobilní data, víkend pryč)
+
+1. Nainstalujte zdarma **Tailscale** na kameru, na domácí počítač i na telefon, kterým se díváte; přihlaste je ke stejnému účtu.
+2. Kamera zobrazí kromě Wi-Fi adresy i adresu **VPN (Tailscale)** začínající `100.`. Tu zadejte v počítači, nebo ji otevřete v prohlížeči telefonu (`http://100.x.x.x:8080` – živý obraz + přehrávač zvuku).
+3. Na mobilních datech zapněte v kameře **Úsporný režim** (~2 snímky/s).
+4. **Nepřesměrovávejte port 8080 do internetu** – spojení bez VPN není šifrované.
