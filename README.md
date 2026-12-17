@@ -8,11 +8,11 @@ Otevřený domácí kamerový systém: **telefon** vysílá obraz a zvuk po dom�
 
 | Zařízení | Soubor | Odkaz |
 |---|---|---|
-| Android 9+ (kamera) | `homecam-camera.apk` | [Stáhnout](https://github.com/makeower2/homecam-download/releases/latest/download/homecam-camera.apk) |
-| Windows (počítač) | `homecam.exe` | [Stáhnout](https://github.com/makeower2/homecam-download/releases/latest/download/homecam.exe) |
-| Ubuntu / Debian (počítač) | `homecam_amd64.deb` | [Stáhnout](https://github.com/makeower2/homecam-download/releases/latest/download/homecam_amd64.deb) |
+| Android 9+ (kamera) | `homecam-camera.apk` | [Stáhnout](https://github.com/makeower2/homecam-download/raw/main/download/homecam-camera.apk) |
+| Windows (počítač) | `homecam.exe` | [Stáhnout](https://github.com/makeower2/homecam-download/raw/main/download/homecam.exe) |
+| Ubuntu / Debian (počítač) | `homecam_amd64.deb` | [Stáhnout z Releases](https://github.com/makeower2/homecam-download/releases) *(zatím není; soubor je pro Git příliš velký)* |
 
-Všechny verze: [Releases](https://github.com/makeower2/homecam-download/releases)
+Kontrolní součty SHA-256: [SHA256SUMS.txt](download/SHA256SUMS.txt)
 
 ## Instalace bez terminálu
 
