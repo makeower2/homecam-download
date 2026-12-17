@@ -1,1 +1,43 @@
-# homecam-download
+# HomeCam – stažení
+
+Otevřený domácí kamerový systém: **telefon** vysílá obraz a zvuk po domácí síti, **počítač** zobrazí živý náhled, hladinu zvuku a umí nahrávat do souborů.
+
+> **Používejte jen otevřeně a se souhlasem všech dospělých v domácnosti.** Telefon v roli kamery viditelně hlásí, že vysílá. Aplikace nemá skrytý režim a nemá sloužit ke skrytému nahrávání jiných osob.
+
+## Stažení (kliknutím)
+
+| Zařízení | Soubor | Odkaz |
+|---|---|---|
+| Android 9+ (kamera) | `homecam-camera.apk` | [Stáhnout](https://github.com/makeower2/homecam-download/releases/latest/download/homecam-camera.apk) |
+| Windows (počítač) | `homecam.exe` | [Stáhnout](https://github.com/makeower2/homecam-download/releases/latest/download/homecam.exe) |
+| Ubuntu / Debian (počítač) | `homecam_amd64.deb` | [Stáhnout](https://github.com/makeower2/homecam-download/releases/latest/download/homecam_amd64.deb) |
+
+Všechny verze: [Releases](https://github.com/makeower2/homecam-download/releases)
+
+## Instalace bez terminálu
+
+**Telefon (kamera)**
+1. Otevřete tento odkaz v prohlížeči **v telefonu** a stáhněte `homecam-camera.apk`.
+2. Ťukněte na stažený soubor. Android nabídne povolení „instalovat z neznámých zdrojů" pro prohlížeč – povolte ho jen pro tuto instalaci.
+3. Spusťte aplikaci, povolte kameru a mikrofon a stiskněte **Spustit vysílání**. Na obrazovce uvidíte adresu, např. `http://192.168.0.5:8080/video`.
+
+**Počítač s Windows**
+1. Stáhněte `homecam.exe` a dvakrát na něj klikněte.
+2. Windows SmartScreen může upozornit na „neznámého vydavatele", protože soubor není podepsaný. Zvolte *Další informace → Přesto spustit*.
+
+**Počítač s Ubuntu / Debianem**
+1. Stáhněte `homecam_amd64.deb` a otevřete ho dvojklikem (Ubuntu Software / Instalátor balíčků), poté *Nainstalovat*. Potřebné knihovny se doinstalují samy.
+2. Spusťte **HomeCam** z nabídky aplikací.
+
+## Použití
+
+1. Telefon i počítač musí být ve stejné Wi-Fi.
+2. V okně HomeCam zadejte IP adresu telefonu (např. `192.168.0.5`) a stiskněte **Připojit**.
+3. Obraz můžete otočit (0/90/180/270°). Tlačítko **Nahrávat** ukládá video se zvukem do souborů `.mkv` po 5 minutách.
+
+Poslech zvuku v reálném čase zatím není, okno ukazuje jen hladinu. Zvuk je ve záznamu.
+
+## Poznámky
+
+- Programy nejsou podepsané a vznikly automatickým sestavením; instalujte je jen z tohoto repozitáře.
+- Telefon vysílá bez šifrování a bez hesla po vaší domácí síti. Nepoužívejte ho ve veřejné Wi-Fi.
