@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ARSTL Dohled – stažení</title>
+<style>
+  :root { --bg:#f4f6f8; --card:#fff; --ink:#1b2530; --muted:#5b6b7a; --accent:#1f6feb; --line:#dde3e9; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:760px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:28px; margin:8px 0 4px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:16px 0; }
+  .card h2 { margin:0 0 4px; font-size:20px; }
+  .card p { margin:4px 0 14px; color:var(--muted); }
+  a.btn { display:block; text-align:center; background:var(--accent); color:#fff; text-decoration:none;
+           font-weight:600; padding:16px 18px; border-radius:12px; font-size:18px; }
+  a.btn:active { filter:brightness(.9); }
+  .off { background:#e6eaee; color:#7a8794; pointer-events:none; }
+  ol { padding-left:22px; margin:8px 0 0; }
+  li { margin:6px 0; }
+  .warn { background:#fff8e6; border-color:#f0d58a; }
+  code { background:#eef1f4; padding:1px 6px; border-radius:6px; font-size:.9em; word-break:break-all; }
+  .qr { text-align:center; } .qr img { width:180px; height:180px; image-rendering:pixelated; }
+  small { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>ARSTL Dohled</h1>
+  <p class="sub">Otevřený domácí kamerový systém: telefon vysílá obraz a zvuk po domácí Wi-Fi, počítač ukáže živý náhled a umí nahrávat.</p>
+
+  <section class="card">
+    <h2>📱 Telefon – kamera (Android 9+)</h2>
+    <p>Otevřete tuto stránku <b>v telefonu</b>, stáhněte a ťukněte na soubor. Android si vyžádá povolení instalace z neznámých zdrojů.</p>
+    <a class="btn" href="download/arstl-dohled-telefon.apk" download>Stáhnout aplikaci pro telefon (13 MB)</a>
+  </section>
+
+  <section class="card">
+    <h2>🖥️ Počítač – Ubuntu / Debian</h2>
+    <p>Soubor otevřete dvojklikem a zvolte <i>Nainstalovat</i>. Doinstaluje se vše potřebné (je nutný internet).</p>
+    <a class="btn" href="download/arstl-dohled_amd64.deb" download>Stáhnout aplikaci pro počítač (83 MB)</a>
+  </section>
+
+  <section class="card">
+    <h2>🪟 Počítač – Windows</h2>
+    <p>Zatím není k dispozici.</p>
+    <a class="btn off" href="#">Připravuje se</a>
+  </section>
+
+  <section class="card">
+    <h2>Jak to použít</h2>
+    <ol>
+      <li>Na telefonu spusťte aplikaci a stiskněte <b>Spustit vysílání</b>. Uvidíte adresu a <b>heslo</b>.</li>
+      <li>V počítači otevřete <b>ARSTL Dohled</b>, stiskněte <b>Hledat telefony</b> (nebo zadejte adresu ručně), vložte heslo a stiskněte <b>Připojit</b>.</li>
+      <li>Zaškrtnutím <b>Poslouchat</b> uslyšíte zvuk. Tlačítko <b>Nahrávat</b> ukládá záznam do složky <code>~/HomeCam/kamera</code> (tlačítko <b>Otevřít složku</b>).</li>
+    </ol>
+    <p><small>Telefon i počítač musí být ve stejné Wi-Fi.</small></p>
+  </section>
+
+  <section class="card warn">
+    <h2>Důležité</h2>
+    <p style="color:inherit">Používejte jen <b>otevřeně a se souhlasem všech dospělých v domácnosti</b>. Telefon na stojánku viditelně hlásí, že vysílá. Spojení je po domácí síti bez šifrování; nepoužívejte veřejnou Wi-Fi. Soubory nejsou podepsané, proto je systém může označit jako neznámé.</p>
+  </section>
+
+  <section class="card">
+    <h2>Kontrolní součty (SHA-256)</h2>
+    <p><small>Telefon: <code>b38cf6ecd644103ec1dd9ea4913a38a55c475f10ee544510d05917aadb9bb9aa</code></small></p>
+    <p><small>Ubuntu: <code>2826875a4045728dd4c70b45763dc7a2ab2b409073d46b4d1abcc9142cc1fb7e</code></small></p>
+  </section>
+
+  <section class="card qr">
+    <p>Otevřít na telefonu:</p>
+    <img src="qr.png" alt="QR kód s odkazem na tuto stránku">
+  </section>
+</main>
+</body>
+</html>

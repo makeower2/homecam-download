@@ -1,5 +1,8 @@
 # ARSTL Dohled – stažení
 
+**Stránka ke stažení (bez přihlášení):** https://makeower2.github.io/homecam-download/
+
+
 **ARSTL Dohled** – otevřený domácí kamerový systém: **telefon** vysílá obraz a zvuk po domácí síti, **počítač** zobrazí živý náhled, hladinu zvuku a umí nahrávat do souborů.
 
 > **Používejte jen otevřeně a se souhlasem všech dospělých v domácnosti.** Telefon v roli kamery viditelně hlásí, že vysílá. Aplikace nemá skrytý režim a nemá sloužit ke skrytému nahrávání jiných osob.
