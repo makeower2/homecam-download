@@ -1,6 +1,6 @@
-# HomeCam – stažení
+# ARSTL Dohled – stažení
 
-Otevřený domácí kamerový systém: **telefon** vysílá obraz a zvuk po domácí síti, **počítač** zobrazí živý náhled, hladinu zvuku a umí nahrávat do souborů.
+**ARSTL Dohled** – otevřený domácí kamerový systém: **telefon** vysílá obraz a zvuk po domácí síti, **počítač** zobrazí živý náhled, hladinu zvuku a umí nahrávat do souborů.
 
 > **Používejte jen otevřeně a se souhlasem všech dospělých v domácnosti.** Telefon v roli kamery viditelně hlásí, že vysílá. Aplikace nemá skrytý režim a nemá sloužit ke skrytému nahrávání jiných osob.
 
@@ -8,31 +8,31 @@ Otevřený domácí kamerový systém: **telefon** vysílá obraz a zvuk po dom�
 
 | Zařízení | Soubor | Odkaz |
 |---|---|---|
-| **Android 9+ (kamera)** | `homecam-camera.apk` | [**Stáhnout APK**](https://github.com/makeower2/homecam-download/raw/main/download/homecam-camera.apk) |
-| **Ubuntu / Debian (počítač)** | `homecam_amd64.deb` | [**Stáhnout DEB**](https://github.com/makeower2/homecam-download/raw/main/download/homecam_amd64.deb) |
-| Windows (počítač) | `homecam.exe` | zatím není, dokud neběží automatické sestavení *(starší verze bez hesla byla odebrána, nefungovala by s novým telefonem)* |
+| **Android 9+ (kamera)** | `arstl-dohled-telefon.apk` | [**Stáhnout APK**](https://github.com/makeower2/homecam-download/raw/main/download/arstl-dohled-telefon.apk) |
+| **Ubuntu / Debian (počítač)** | `arstl-dohled_amd64.deb` | [**Stáhnout DEB**](https://github.com/makeower2/homecam-download/raw/main/download/arstl-dohled_amd64.deb) |
+| Windows (počítač) | `arstl-dohled.exe` | zatím není (vyžaduje automatické sestavení) |
 
 Kontrolní součty SHA-256: [SHA256SUMS.txt](download/SHA256SUMS.txt)
 
 ## Instalace bez terminálu
 
 **Telefon (kamera)**
-1. Otevřete tento odkaz v prohlížeči **v telefonu** a stáhněte `homecam-camera.apk`.
+1. Otevřete tento odkaz v prohlížeči **v telefonu** a stáhněte `arstl-dohled-telefon.apk`.
 2. Ťukněte na stažený soubor. Android nabídne povolení „instalovat z neznámých zdrojů" pro prohlížeč – povolte ho jen pro tuto instalaci.
 3. Spusťte aplikaci, povolte kameru a mikrofon a stiskněte **Spustit vysílání**. Na obrazovce uvidíte adresu, např. `http://192.168.0.5:8080/video`.
 
 **Počítač s Windows**
-1. Stáhněte `homecam.exe` a dvakrát na něj klikněte.
+1. Stáhněte `arstl-dohled.exe` a dvakrát na něj klikněte.
 2. Windows SmartScreen může upozornit na „neznámého vydavatele", protože soubor není podepsaný. Zvolte *Další informace → Přesto spustit*.
 
 **Počítač s Ubuntu / Debianem**
-1. Stáhněte `homecam_amd64.deb` a otevřete ho dvojklikem (Ubuntu Software / Instalátor balíčků), poté *Nainstalovat*. Potřebné knihovny včetně `ffmpeg` se doinstalují samy (je potřeba internet).
-2. Spusťte **HomeCam** z nabídky aplikací.
+1. Stáhněte `arstl-dohled_amd64.deb` a otevřete ho dvojklikem (Ubuntu Software / Instalátor balíčků), poté *Nainstalovat*. Potřebné knihovny včetně `ffmpeg` se doinstalují samy (je potřeba internet).
+2. Spusťte **ARSTL Dohled** z nabídky aplikací.
 
 ## Použití
 
 1. Telefon i počítač musí být ve stejné Wi-Fi.
-2. V okně HomeCam zadejte IP adresu telefonu (např. `192.168.0.5`) a **heslo, které ukazuje telefon**, a stiskněte **Připojit**.
+2. V okně ARSTL Dohled zadejte IP adresu telefonu (např. `192.168.0.5`) a **heslo, které ukazuje telefon**, a stiskněte **Připojit**.
 3. Obraz můžete otočit (0/90/180/270°). Tlačítko **Nahrávat** ukládá video se zvukem do souborů `.mkv` po 5 minutách.
 
 Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuje vždy a zvuk je i ve záznamu.
