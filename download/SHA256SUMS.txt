@@ -1,2 +1,2 @@
 b38cf6ecd644103ec1dd9ea4913a38a55c475f10ee544510d05917aadb9bb9aa  arstl-dohled-telefon.apk
-cb6131dec831c8b027522e265dad2b87e5de2a4053911d676701cd3ddbe68270  arstl-dohled_amd64.deb
+9520e1491926cddf3c50f1a0b7875a9a2f3fa388a362f50d19be4e3a80ebdf7d  arstl-dohled_amd64.deb
