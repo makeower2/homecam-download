@@ -32,7 +32,7 @@ Kontrolní součty SHA-256: [SHA256SUMS.txt](download/SHA256SUMS.txt)
 ## Použití
 
 1. Telefon i počítač musí být ve stejné Wi-Fi.
-2. V okně ARSTL Dohled zadejte IP adresu telefonu (např. `192.168.0.5`) a **heslo, které ukazuje telefon**, a stiskněte **Připojit**.
+2. V okně ARSTL Dohled stiskněte **Hledat telefony** (adresa se vyplní sama) nebo zadejte IP telefonu ručně (např. `192.168.0.5`). Přidejte **heslo, které ukazuje telefon**, a stiskněte **Připojit**.
 3. Obraz můžete otočit (0/90/180/270°). Tlačítko **Nahrávat** ukládá video se zvukem do souborů `.mkv` po 5 minutách.
 
 Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuje vždy a zvuk je i ve záznamu.
