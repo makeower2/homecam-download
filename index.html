@@ -41,7 +41,7 @@
   <section class="card">
     <h2>🖥️ Počítač – Ubuntu / Debian</h2>
     <p>Soubor otevřete dvojklikem a zvolte <i>Nainstalovat</i>. Doinstaluje se vše potřebné (je nutný internet).</p>
-    <a class="btn" href="download/arstl-dohled_amd64.deb" download>Stáhnout aplikaci pro počítač (83 MB)</a>
+    <a class="btn" href="download/arstl-dohled_amd64.deb" download>Stáhnout aplikaci pro počítač (88 MB)</a>
   </section>
 
   <section class="card">
@@ -61,7 +61,18 @@
   </section>
 
   <section class="card">
-    <h2>Na dálku (mobilní data, víkend pryč)</h2>
+    <h2>Sledování z internetu přes domácí počítač (bez cizího účtu)</h2>
+    <ol>
+      <li>V aplikaci na počítači zaškrtněte <b>Sledování z internetu</b> (port 8443). Zobrazí se heslo a otisk certifikátu. Počítač musí běžet a být připojený ke kameře.</li>
+      <li>Na routeru, na kterém je počítač, <b>přesměrujte jen tento jeden port</b> (TCP 8443) na IP počítače. Nic jiného neotevírejte. Máte-li routerů víc, jde o ten, který je přímo za internetem.</li>
+      <li>Tlačítkem <b>Zjistit veřejnou IP</b> ověřte, že IP shodná s tou, kterou ukazuje router. Pokud se liší, spojení je sdílené u operátora a tento postup nepůjde.</li>
+      <li>Zvenku otevřete <code>https://veřejná-IP:8443</code>, přihlaste se (uživatel <code>dohled</code> + heslo z aplikace). Prohlížeč jednou upozorní na neznámý certifikát – porovnejte jeho otisk s tím v aplikaci.</li>
+    </ol>
+    <p><small>Spojení je šifrované a po 5 špatných pokusech se adresa na 15 minut zablokuje. Hub jen vysílá obraz a zvuk, nic neovládá. Veřejná IP u domácího připojení se může měnit. Kamera zatím musí být ve stejné domácí síti jako počítač.</small></p>
+  </section>
+
+  <section class="card">
+    <h2>Na dálku přes VPN (Tailscale) – alternativa</h2>
     <ol>
       <li>Nainstalujte na <b>telefon-kameru</b>, na <b>domácí počítač</b> a na <b>telefon, kterým se budete dívat</b>, zdarma aplikaci <b>Tailscale</b> (tailscale.com) a přihlaste všechna zařízení ke stejnému účtu.</li>
       <li>V ARSTL Dohled na kameře uvidíte kromě Wi-Fi adresy i adresu <b>VPN (Tailscale)</b> – začíná <code>100.</code></li>
@@ -79,7 +90,7 @@
   <section class="card">
     <h2>Kontrolní součty (SHA-256)</h2>
     <p><small>Telefon: <code>fe956a1bbfce19f5a4339dd019ff0a282e5bb6457e4c8d294375d7c0b465644c</code></small></p>
-    <p><small>Ubuntu: <code>4bfd91b703a1541d595b1d87f24a318a9929b3e30a2a42968631305ec957e8f5</code></small></p>
+    <p><small>Ubuntu: <code>3b3880fa5d5f3779e020b79668095e01a793a135d1f4e92a68540b0eb0051ccf</code></small></p>
   </section>
 
   <section class="card qr">

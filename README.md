@@ -51,3 +51,7 @@ Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuj
 2. Kamera zobrazí kromě Wi-Fi adresy i adresu **VPN (Tailscale)** začínající `100.`. Tu zadejte v počítači, nebo ji otevřete v prohlížeči telefonu (`http://100.x.x.x:8080` – živý obraz + přehrávač zvuku).
 3. Na mobilních datech zapněte v kameře **Úsporný režim** (~2 snímky/s).
 4. **Nepřesměrovávejte port 8080 do internetu** – spojení bez VPN není šifrované.
+
+## Sledování z internetu přes domácí počítač (bez cizího účtu)
+
+V aplikaci na PC zaškrtněte **Sledování z internetu** (výchozí port 8443). Na routeru přesměrujte **jen tento TCP port** na počítač a zvenku otevřete `https://veřejná-IP:8443` (uživatel `dohled`, heslo z aplikace). Šifrování TLS, po 5 špatných pokusech blokace adresy na 15 minut, jen čtení. Funguje jen s veřejnou IP (tlačítko **Zjistit veřejnou IP**). Kamera zatím musí být v domácí síti s počítačem; vysílání z telefonu na mobilních datech přímo do počítače zatím není.
