@@ -60,3 +60,6 @@ Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuj
 4. **Kamera na mobilních datech:** v telefonu zaškrtněte **Vysílat na domácí počítač**, vložte adresu, heslo kamery a kód spárování. Telefon se k PC připojí sám (odchozí spojení) a PC obraz zobrazí a může nahrávat.
 
 Šifrování TLS; telefon vysílá jen počítači s odpovídajícím kódem spárování; po 5 špatných pokusech blokace adresy na 15 minut; diváci mají jen čtení.
+
+**Více kamer a přiblížení.** Tlačítkem **＋ Další kamera** otevřete další okno (až 4); druhému telefonu nastavte *Číslo kamery* 2 (u vysílání přes hub). Přiblížení ovládají tlačítka − / 1× / + v okně PC, na stránce hubu i na stránce telefonu.
+
