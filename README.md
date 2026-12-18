@@ -54,4 +54,9 @@ Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuj
 
 ## Sledování z internetu přes domácí počítač (bez cizího účtu)
 
-V aplikaci na PC zaškrtněte **Sledování z internetu** (výchozí port 8443). Na routeru přesměrujte **jen tento TCP port** na počítač a zvenku otevřete `https://veřejná-IP:8443` (uživatel `dohled`, heslo z aplikace). Šifrování TLS, po 5 špatných pokusech blokace adresy na 15 minut, jen čtení. Funguje jen s veřejnou IP (tlačítko **Zjistit veřejnou IP**). Kamera zatím musí být v domácí síti s počítačem; vysílání z telefonu na mobilních datech přímo do počítače zatím není.
+1. V aplikaci na PC zaškrtněte **Sledování z internetu** (port 8443). Zobrazí se heslo pro sledování, **heslo kamery** a **kód spárování**.
+2. Na routeru přesměrujte **jen TCP port 8443** na počítač. Ověřte tlačítkem **Zjistit veřejnou IP**, že připojení není sdílené u operátora.
+3. **Sledování:** `https://veřejná-IP:8443`, uživatel `dohled`.
+4. **Kamera na mobilních datech:** v telefonu zaškrtněte **Vysílat na domácí počítač**, vložte adresu, heslo kamery a kód spárování. Telefon se k PC připojí sám (odchozí spojení) a PC obraz zobrazí a může nahrávat.
+
+Šifrování TLS; telefon vysílá jen počítači s odpovídajícím kódem spárování; po 5 špatných pokusech blokace adresy na 15 minut; diváci mají jen čtení.

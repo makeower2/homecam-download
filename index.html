@@ -63,12 +63,13 @@
   <section class="card">
     <h2>Sledování z internetu přes domácí počítač (bez cizího účtu)</h2>
     <ol>
-      <li>V aplikaci na počítači zaškrtněte <b>Sledování z internetu</b> (port 8443). Zobrazí se heslo a otisk certifikátu. Počítač musí běžet a být připojený ke kameře.</li>
-      <li>Na routeru, na kterém je počítač, <b>přesměrujte jen tento jeden port</b> (TCP 8443) na IP počítače. Nic jiného neotevírejte. Máte-li routerů víc, jde o ten, který je přímo za internetem.</li>
-      <li>Tlačítkem <b>Zjistit veřejnou IP</b> ověřte, že IP shodná s tou, kterou ukazuje router. Pokud se liší, spojení je sdílené u operátora a tento postup nepůjde.</li>
-      <li>Zvenku otevřete <code>https://veřejná-IP:8443</code>, přihlaste se (uživatel <code>dohled</code> + heslo z aplikace). Prohlížeč jednou upozorní na neznámý certifikát – porovnejte jeho otisk s tím v aplikaci.</li>
+      <li>V aplikaci na počítači zaškrtněte <b>Sledování z internetu</b> (port 8443). Zobrazí se <b>heslo pro sledování</b>, <b>heslo kamery</b> a <b>kód spárování</b>. Počítač musí běžet.</li>
+      <li>Na routeru, který je přímo za internetem, <b>přesměrujte jen TCP port 8443</b> na počítač. Nic jiného neotevírejte.</li>
+      <li>Tlačítkem <b>Zjistit veřejnou IP</b> ověřte, že se shoduje s tou, kterou ukazuje router. Pokud ne, spojení je sdílené u operátora a tento postup nepůjde.</li>
+      <li><b>Sledování:</b> zvenku otevřete <code>https://veřejná-IP:8443</code> (uživatel <code>dohled</code> + heslo pro sledování). Prohlížeč jednou upozorní na neznámý certifikát.</li>
+      <li><b>Kamera na chatě (mobilní data):</b> v telefonu zaškrtněte <i>Vysílat na domácí počítač</i>, vložte veřejnou IP s portem, heslo kamery a kód spárování. Telefon se ke vašemu počítači připojí sám a pošle obraz i zvuk. Počítač je zobrazí a může nahrávat.</li>
     </ol>
-    <p><small>Spojení je šifrované a po 5 špatných pokusech se adresa na 15 minut zablokuje. Hub jen vysílá obraz a zvuk, nic neovládá. Veřejná IP u domácího připojení se může měnit. Kamera zatím musí být ve stejné domácí síti jako počítač.</small></p>
+    <p><small>Spojení je šifrované. Telefon vysílá jen počítači, jehož certifikát odpovídá kódu spárování. Po 5 špatných pokusech se adresa na 15 minut zablokuje. Veřejná IP u domácího připojení se může měnit. Na mobilních datech zapněte Úsporný režim.</small></p>
   </section>
 
   <section class="card">
@@ -89,8 +90,8 @@
 
   <section class="card">
     <h2>Kontrolní součty (SHA-256)</h2>
-    <p><small>Telefon: <code>fe956a1bbfce19f5a4339dd019ff0a282e5bb6457e4c8d294375d7c0b465644c</code></small></p>
-    <p><small>Ubuntu: <code>3b3880fa5d5f3779e020b79668095e01a793a135d1f4e92a68540b0eb0051ccf</code></small></p>
+    <p><small>Telefon: <code>a462d736892d67d13c3cfad2540060352af8d8b14b8c2930fafce637b5533465</code></small></p>
+    <p><small>Ubuntu: <code>c57e1942a9b037aa16551ab7788fdd2002998a6c16fd580273a24a2ebd1fd702</code></small></p>
   </section>
 
   <section class="card qr">
