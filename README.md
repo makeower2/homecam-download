@@ -61,5 +61,5 @@ Zaškrtnutím **Poslouchat** uslyšíte zvuk z telefonu. Hladina zvuku se ukazuj
 
 Šifrování TLS; telefon vysílá jen počítači s odpovídajícím kódem spárování; po 5 špatných pokusech blokace adresy na 15 minut; diváci mají jen čtení.
 
-**Více kamer a přiblížení.** Tlačítkem **＋ Další kamera** otevřete další okno (až 4); druhému telefonu nastavte *Číslo kamery* 2 (u vysílání přes hub). Přiblížení ovládají tlačítka − / 1× / + v okně PC, na stránce hubu i na stránce telefonu.
+**Více kamer a přiblížení.** Tlačítkem **＋ Další kamera** přidáte další kameru do téhož okna (až 4 vedle sebe, tlačítko ✕ Odebrat ji zase odstraní); druhému telefonu nastavte *Číslo kamery* 2 (u vysílání přes hub). Přiblížení ovládají tlačítka − / 1× / + v okně PC, na stránce hubu i na stránce telefonu.
 
